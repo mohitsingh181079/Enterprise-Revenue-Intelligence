@@ -1,4 +1,5 @@
 # 📊 Enterprise Revenue & Customer Retention Intelligence
+### By Mohit Singh
 
 ### Executive Summary
 In high-volume enterprise e-commerce environments, acquiring new customers costs 5x more than retaining existing ones.
