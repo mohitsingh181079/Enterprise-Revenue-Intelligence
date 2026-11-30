@@ -31,3 +31,6 @@ git clone https://github.com/mohitsingh181079/Enterprise-Revenue-Intelligence.gi
 cd Enterprise-Revenue-Intelligence
 pip install -r requirements.txt
 streamlit run app/dashboard.py
+### 👨‍💻 Author
+**Mohit Singh** | Data Analyst | Business Intelligence & Predictive Analytics
+[LinkedIn](https://linkedin.com/in/mohitsingh181079) • [GitHub](https://github.com/mohitsingh181079)
